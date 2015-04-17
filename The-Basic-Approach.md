@@ -14,6 +14,8 @@ Pattern:    **LLRCRLPGGVITTKQWQ
 Target:              H
 ```
 
+i.e. each pattern is a window(whose size is 19 in this instance) onto a short segment of protein chain centred on the residue to be predicted (in this instance the central Ser residue which forms part of a helix). The extra symbol '*' is used for windows that overlap the terminal of a chain.
+
 Conventionally, there are three target classes - helix(H), strand(E) and coil(C) - defined by collapsing the original 8 structures defined in Dictionary of Protein Secondary Structure (DSSP) according to the following rules:
 
 ```
@@ -23,7 +25,13 @@ DSSP classes:                 Prediction class:
 B, I, S, T, e, g, h               (C) coil
 ```
 
+Both the residues and target classes are encoded in unary format:
+```
+Alanine:   1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Helix:     1 0 0
+```
 
+Thus each pattern presented to the network comprises n*20 inputs for a window of size n (a gap is represented by 20 zeros, i.e. when the window overlaps the end of the chain)
 ## Reference
 
 1. Secondary Structure Prediction with Feed-Forward Nets: the Basics - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-pred-old.html
