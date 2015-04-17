@@ -36,4 +36,4 @@ Helix:     1 0 0
 Thus each pattern presented to the network comprises n*20 inputs for a window of size n (a gap is represented by 20 zeros, i.e. when the window overlaps the end of the chain)
 ## Reference
 
-1. Secondary Structure Prediction with Feed-Forward Nets: the Basics - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-pred-old.html
+* Secondary Structure Prediction with Feed-Forward Nets: the Basics - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-pred-old.html
