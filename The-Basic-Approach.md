@@ -27,8 +27,10 @@ B, I, S, T, e, g, h               (C) coil
 
 Both the residues and target classes are encoded in unary format:
 ```
-Alanine:   1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+           A R N D C E Q G H I L K M F P S T W Y V
+Ser:       0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0
 Helix:     1 0 0
+           H E C
 ```
 
 Thus each pattern presented to the network comprises n*20 inputs for a window of size n (a gap is represented by 20 zeros, i.e. when the window overlaps the end of the chain)
