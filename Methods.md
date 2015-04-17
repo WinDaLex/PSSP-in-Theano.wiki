@@ -17,3 +17,4 @@ This neural network is a 19(20)-100-3 network, i.e. a net with an input window o
 ## Reference
 
 * Bamboo: Bayesian Model of Protein Primary Sequence for Secondary Structure Prediction - http://bamboo.byu.edu/users/dahl/bamboo.byu.edu/
+* Secondary Structure Prediction with Feed-Forward Nets: the Basics - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-pred-old.html
