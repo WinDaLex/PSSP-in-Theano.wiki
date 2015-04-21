@@ -1,6 +1,7 @@
 Welcome to the PSSP-in-Theano wiki!
 
-* [[Introduction]]
-* [[Results]]
-* [[The Basic Approach]]
-* [[Methods]]
+1. [[Introduction]]
+1. [[The Basic Approach]]
+1. [[Methods]]
+1. [[Results]]
+1. [[Discussion]]
