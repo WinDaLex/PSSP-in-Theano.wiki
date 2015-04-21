@@ -8,6 +8,10 @@ Protein secondary structure prediction (PSSP) is an important topic in bioinform
 
 ## Neural Networks
 
+### What are neural networks?
+
+![neural network architecture](https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Colored_neural_network.svg/450px-Colored_neural_network.svg.png)
+
 ### Why use neural networks to predict protein structures?
 
 Because they are effective. Judging by the published results in the protein biochemistry literature, neural networks have produced the most accurate secondary structure predictions for the majority of the past decade. [1]
