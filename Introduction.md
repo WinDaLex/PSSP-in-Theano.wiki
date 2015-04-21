@@ -10,7 +10,7 @@ Protein secondary structure prediction (PSSP) is an important topic in bioinform
 
 ### What are neural networks?
 
-Neural networks, which are more accurately called "artificial neural networks", are some famous powerful methods of machine learning. They are inspired by biological neural networks in the brain of animals. The architecture of a feed-forward neural network which is what I used in this project looks like the following image:
+Neural networks, which are more accurately called "artificial neural networks", are some famous powerful methods of machine learning. They are inspired by biological neural networks in the brain of animals. The architecture of a feedforward neural network which is what I used in this project looks like the following image:
 
 ![neural network architecture](https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Colored_neural_network.svg/450px-Colored_neural_network.svg.png)
 
