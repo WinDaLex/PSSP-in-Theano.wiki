@@ -10,9 +10,11 @@ Besides, you know, deep learning is popular these years and has been applied to 
 
 ### Why use neural networks to predict protein structures?
 
-Because they are effective. Judging by the published results in the protein biochemistry literature, neural networks have produced the most accurate secondary structure predictions for the majority of the past decade.
+Because they are effective. Judging by the published results in the protein biochemistry literature, neural networks have produced the most accurate secondary structure predictions for the majority of the past decade. [1]
 
 ## Reference
 
+1. Secondary Structure Prediction with Feed-Forward Nets: Introduction
+ - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-intro.html
 1. Secondary Structure Prediction with Feed-Forward Nets: Feed-Forward Networks
  - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-nn.html
