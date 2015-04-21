@@ -17,6 +17,9 @@ The secondary structure data was derived from the ASTRAL SCOP 1.75 structure set
 
 This neural network is a 19(20)-100-3 network, i.e. a net with an input window of 19, which means 380 input nodes, one hundred hidden nodes in a single hidden layer and three outputs.
 
+### Theano
+
+
 ## Reference
 
 1. Bamboo: Bayesian Model of Protein Primary Sequence for Secondary Structure Prediction - http://bamboo.byu.edu/users/dahl/bamboo.byu.edu/
