@@ -1,0 +1,1 @@
+Besides, you know, deep learning is popular these years and has been applied to many fields. Why not try deeper architectures of neural networks in protein secondary structure prediction? Or at least, use some deep learning technologies to speed up learning of artificial neural networks so that we can use larger data sets. These are what I am trying to do in my project.
