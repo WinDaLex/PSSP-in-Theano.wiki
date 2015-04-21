@@ -14,4 +14,5 @@ Because they are effective. Judging by the published results in the protein bioc
 
 ## Reference
 
-1. Secondary Structure Prediction with Feed-Forward Nets: the Basics - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-pred-old.html
+1. Secondary Structure Prediction with Feed-Forward Nets: Feed-Forward Networks
+ - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-nn.html
