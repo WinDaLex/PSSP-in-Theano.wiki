@@ -13,6 +13,11 @@ also good for comparing.
 
 Sequence profiles. Each residue is encoded using 20 real numbers (rather than by a one and 19 zeros) representing the frequency with which each of the 20 amino acids occur at that position in the alignment. Approx. 6% improvement in prediction accuracy.
 
+pssm
+
+refseq_protein
+
+
 ## Neural Networks
 
 
