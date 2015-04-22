@@ -2,6 +2,10 @@
 
 I have implemented an artificial neural network which can reach 78% Q3 accuracy. It is very very close to the state-of-the-art 80% Q3 accuracy. I used a Python deep learning library named Theano to build a three layers' neural network. The size of the input layer, the hidden layer and the output layer are 380, 100, 3 respectively. In the beginning, I can only get almost 70% Q3 accuracy. And then, I used MSA which is Multiple Sequence Alignment to improve my prediction. I reached 78% Q3 accuracy. To be specific, I used standalone blast+ to get PSSMs (Position Specific Scoring Matrix) as inputs of my neural network. Now, I am going to generate PSSMs from larger data sets to see whether I can overcome 78%.
 
+## CASP
+
+CASP, which stands for Critical Assessment of Techniques for Protein Structure Prediction, is a community-wide experiment for protein structure prediction taking place every two years since 1994. CASP provides with an opportunity to assess the quality of available human, non-automated methodology (human category) and automatic servers for protein structure prediction (server category, introduced in the CASP7). [1][2]
+
 ***
 
 **Table 1.** Overall Q3 accuracy (%) of TorusDBN, PSIPRED on ASTRAL30 and CASP9 test data sets.
@@ -75,4 +79,8 @@ I have implemented an artificial neural network which can reach 78% Q3 accuracy.
 
 ## Reference
 
-* Li, Dahl, Vannucci, Joo, Tsai (2014), Bayesian Model of Protein Primary Sequence for Secondary Structure Prediction (http://dahl.byu.edu/software/bamboo/)
+1. Protein structure prediction. (2015, February 14). In _Wikipedia, The Free Encyclopedia_. Retrieved 21:35, April 22, 2015, from http://en.wikipedia.org/w/index.php?title=Protein_structure_prediction&oldid=647104797
+
+2. CASP, which stands for Critical Assessment of Techniques for Protein Structure Prediction, is a community-wide experiment for protein structure prediction taking place every two years since 1994. CASP provides with an opportunity to assess the quality of available human, non-automated methodology (human category) and automatic servers for protein structure prediction (server category, introduced in the CASP7).
+
+3. Li, Dahl, Vannucci, Joo, Tsai (2014), Bayesian Model of Protein Primary Sequence for Secondary Structure Prediction (http://dahl.byu.edu/software/bamboo/)
