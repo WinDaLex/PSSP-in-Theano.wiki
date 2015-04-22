@@ -1,6 +1,6 @@
 # Introduction (Background)
 
-# Importance of Determining Higher Order Protein Structure
+### Importance of Determining Higher Order Protein Structure
 
 
 
