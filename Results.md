@@ -73,3 +73,6 @@ I have implemented an artificial neural network which can reach 78% Q3 accuracy.
 | Coil    |  17   |   29   |  86  |
 | Overall |  81   |        |      |
 
+## Reference
+
+* Li, Dahl, Vannucci, Joo, Tsai (2014), Bayesian Model of Protein Primary Sequence for Secondary Structure Prediction (http://dahl.byu.edu/software/bamboo/)
