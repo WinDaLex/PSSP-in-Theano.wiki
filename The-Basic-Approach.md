@@ -14,7 +14,7 @@ Pattern:    **LLRCRLPGGVITTKQWQ
 Target:              H
 ```
 
-i.e. each pattern is a window(whose size is 19 in this instance) onto a short segment of protein chain centred on the residue to be predicted (in this instance the central Ser residue which forms part of a helix). The extra symbol '*' is used for windows that overlap the terminal of a chain.
+i.e. each pattern is a window (whose size is 19 in this instance) onto a short segment of protein chain centred on the residue to be predicted (in this instance the central Ser residue which forms part of a helix). The extra symbol '*' is used for windows that overlap the terminal of a chain.
 
 Conventionally, there are three target classes - helix(H), strand(E) and coil(C) - defined by collapsing the original 8 structures defined in Dictionary of Protein Secondary Structure (DSSP) according to the following rules:
 
