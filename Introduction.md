@@ -1,4 +1,4 @@
-# Introduction
+# Introduction (Background)
 
 Protein secondary structure prediction with neural networks.
 
