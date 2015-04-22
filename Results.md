@@ -81,6 +81,6 @@ CASP, which stands for Critical Assessment of Techniques for Protein Structure P
 
 1. Protein structure prediction. (2015, February 14). In _Wikipedia, The Free Encyclopedia_. Retrieved 21:35, April 22, 2015, from http://en.wikipedia.org/w/index.php?title=Protein_structure_prediction&oldid=647104797
 
-2. CASP, which stands for Critical Assessment of Techniques for Protein Structure Prediction, is a community-wide experiment for protein structure prediction taking place every two years since 1994. CASP provides with an opportunity to assess the quality of available human, non-automated methodology (human category) and automatic servers for protein structure prediction (server category, introduced in the CASP7).
+2. Battey JN, Kopp J, Bordoli L, Read RJ, Clarke ND, Schwede T; Kopp; Bordoli; Read; Clarke; Schwede (2007). "Automated server predictions in CASP7". _Proteins_ 69 (Suppl 8): 68–82. doi:10.1002/prot.21761. PMID 17894354
 
 3. Li, Dahl, Vannucci, Joo, Tsai (2014), Bayesian Model of Protein Primary Sequence for Secondary Structure Prediction (http://dahl.byu.edu/software/bamboo/)
