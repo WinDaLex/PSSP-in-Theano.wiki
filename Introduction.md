@@ -6,9 +6,7 @@ Protein structure prediction is the prediction of the three-dimensional structur
 
 ### Importance of Determining Higher Order Protein Structure
 
-
-
-Protein secondary structure prediction (PSSP) is an important topic in bioinformatics. Understanding protein structure is crucial for analyzing protein function and application like drug design.
+Protein structure prediction is one of the most important goals pursued by bioinformatics and theoretical chemistry; it is highly critical in analyzing protein function and application like drug design.
 
 Because experimental methods for determining protein structure are time-consumping and expensive, scientists started to predict secondary structures of proteins from their primary sequences by using machine learning methods decades ago. Neural networks have been proved to be an effective way to do this work.
 
