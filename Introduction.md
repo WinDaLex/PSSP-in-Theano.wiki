@@ -1,13 +1,12 @@
-# Introduction (Background)
+# Introduction
+
+## Protein Secondary Structure Prediction
+
+Protein structure prediction is the prediction of the three-dimensional structure of a protein from its amino acid sequence — that is, the prediction of its folding and its secondary, tertiary, and quaternary structure from its primary structure.
 
 ### Importance of Determining Higher Order Protein Structure
 
 
-
-
-Protein secondary structure prediction with neural networks.
-
-## Protein Secondary Structure Prediction
 
 Protein secondary structure prediction (PSSP) is an important topic in bioinformatics. Understanding protein structure is crucial for analyzing protein function and application like drug design.
 
