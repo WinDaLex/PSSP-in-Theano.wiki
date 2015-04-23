@@ -26,5 +26,8 @@ Because they are effective. Judging by the published results in the protein bioc
 
 ## Reference
 
+1. Protein structure prediction. (2015, February 14). In Wikipedia, The Free Encyclopedia. Retrieved 21:21, April 23, 2015, from http://en.wikipedia.org/w/index.php?title=Protein_structure_prediction&oldid=647104797
+
 1. Secondary Structure Prediction with Feed-Forward Nets: Introduction - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-intro.html
+
 1. Secondary Structure Prediction with Feed-Forward Nets: Feed-Forward Networks - http://www.biochem.ucl.ac.uk/~shepherd/sspred_tutorial/ss-nn.html
