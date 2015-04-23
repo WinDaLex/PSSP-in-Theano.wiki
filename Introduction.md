@@ -1,5 +1,3 @@
-# Introduction
-
 ## Protein Secondary Structure Prediction
 
 Protein structure prediction is the prediction of the three-dimensional structure of a protein from its amino acid sequence — that is, the prediction of its folding and its secondary, tertiary, and quaternary structure from its primary structure.
