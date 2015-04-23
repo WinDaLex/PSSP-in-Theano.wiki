@@ -8,6 +8,9 @@ Protein structure prediction is the prediction of the three-dimensional structur
 
 Protein structure prediction is one of the most important goals pursued by bioinformatics and theoretical chemistry; it is highly critical in analyzing protein function and application like drug design.
 
+Accurate secondary structure prediction can improve fold recognition and ab initio protein structure prediction, classification of structural motifs, and refinement of sequence alignments.
+
+
 Because experimental methods for determining protein structure are time-consumping and expensive, scientists started to predict secondary structures of proteins from their primary sequences by using machine learning methods decades ago. Neural networks have been proved to be an effective way to do this work.
 
 ## Neural Networks
