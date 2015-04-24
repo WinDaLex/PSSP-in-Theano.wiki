@@ -7,7 +7,7 @@ Amino Acid Sequences: LLRCRLPGGVITTKQWQAIDKFAGENTIYGSIRLTNRQTFQFHGILPVHQMLHSVGLD
 Secondary Structure:  CCCCCCHHHCCCHHHHHHHHHHHHHHCCCCCCCCCCCCCEEECCCCCHHHHHHHCCCCCC
 ```
 
-In this neural network, each training pair is of the form:
+In this neural network, each input output pair is of the form:
 
 ```
 Pattern:    **LLRCRLPGGVITTKQWQ
