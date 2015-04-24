@@ -1,4 +1,4 @@
-Welcome to the PSSP-in-Theano wiki!
+**Protein Secondary Structure Prediction with Neural Networks**
 
 1. [[Introduction]]
 1. [[The Basic Approach]]
