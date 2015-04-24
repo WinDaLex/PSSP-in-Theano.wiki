@@ -10,8 +10,8 @@ Secondary Structure:  CCCCCCHHHCCCHHHHHHHHHHHHHHCCCCCCCCCCCCCEEECCCCCHHHHHHHCCCC
 In this neural network, each input output pair is of the form:
 
 ```
-Pattern:    **LLRCRLPGGVITTKQWQ
-Target:              H
+Input:    **LLRCRLPGGVITTKQWQ
+Output:            H
 ```
 
 i.e. each pattern is a window (whose size is 19 in this instance) onto a short segment of protein chain centred on the residue to be predicted (in this instance the central Ser residue which forms part of a helix). The extra symbol '*' is used for windows that overlap the terminal of a chain.
