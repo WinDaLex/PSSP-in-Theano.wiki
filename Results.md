@@ -79,6 +79,26 @@ CASP, which stands for Critical Assessment of Techniques for Protein Structure P
 | Coil    |  17   |   29   |  86  |
 | Overall |  81   |        |      |
 
+***
+
+* ASTRAL30
+
+|         | TorusDBN | PSIPRED-PDB | PSIPRED-NR |
+|:--------|:--------:|:-----------:|:----------:| 
+| Helix   |    69    |     77      |     79     |
+| Strand  |    33    |     66      |     68     |
+| Coil    |    71    |     83      |     88     |
+| Overall |    62    |     77      |     80     |
+
+* CASP 9
+
+|         | TorusDBN | PSIPRED-PDB | PSIPRED-NR |
+|:--------|:--------:|:-----------:|:----------:| 
+| Helix   |    72    |     77      |     82     |
+| Strand  |    30    |     62      |     69     |
+| Coil    |    71    |     80      |     86     |
+| Overall |    61    |     75      |     81     |
+
 ## Reference
 
 1. Protein structure prediction. (2015, February 14). In _Wikipedia, The Free Encyclopedia_. Retrieved 21:35, April 22, 2015, from http://en.wikipedia.org/w/index.php?title=Protein_structure_prediction&oldid=647104797
