@@ -13,18 +13,18 @@ also good for comparing.
 
 Sequence profiles. Each residue is encoded using 20 real numbers (rather than by a one and 19 zeros) representing the frequency with which each of the 20 amino acids occur at that position in the alignment. Approx. 6% improvement in prediction accuracy.
 
-pssm
+PSSM, which is Position-Specific Scoring Matrix...
 
-refseq_protein
+The database searched is the RefSeq database from NCBI. The Reference Sequence (RefSeq) collection provides a comprehensive, integrated, non-redundant, well-annotated set of sequences, including genomic DNA, transcripts, and proteins. **Size, Date**
 
 
 ## Neural Networks
 
-
+In this prediction system, there are two neural networks. One of them is a sequence-to-structure network, which use protein sequence as inputs and predict the possibilities of secondary structures. And the another use the output of first network, and predict the same result as the former. The second network can take the correlation of consecutive patterns into account. That can bring approximately 2% improvement.
 
 ### Architecture
 
-This neural network is a 19(20)-100-3 network, i.e. a net with an input window of 19, which means 380 input nodes, one hundred hidden nodes in a single hidden layer and three outputs.
+The first-level neural network is a 19(20)-100-3 network, i.e. a net with an input window of 19, which means 380 input nodes, one hundred hidden nodes in a single hidden layer and three outputs.
 
 ### Theano
 
