@@ -8,7 +8,7 @@ Protein structure prediction is one of the most important goals pursued by bioin
 
 ##
 
-Experimental methods for determining protein structure are quite time-consumping and expensive. In contrast to the slower increase in the number of known protein structures, an exploding number of known protein sequences has been produced every year. It is widely accepted that the amino acid sequence contains sufficient information to determine the three dimensional structure of a protein. Based on these reasons, scientists started to predict protein structure.
+Experimental methods for determining protein structure are quite time-consumping and expensive. In contrast to the slower increase in the number of known protein structures, an exploding number of known protein sequences has been produced every year. It is widely accepted that the amino acid sequence contains sufficient information to determine the three dimensional structure of a protein. Based on these reasons, scientists started to predict protein structure decades ago.
 
 Accurate secondary structure prediction can improve fold recognition and ab initio protein structure prediction, classification of structural motifs, and refinement of sequence alignments.
 
